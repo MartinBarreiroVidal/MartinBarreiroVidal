@@ -104,17 +104,7 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 
 ---
 
-## 📊 Estadísticas de GitHub
 
-<div align="center">
-
-![Estadísticas de Martín](https://github-readme-stats.vercel.app/api?username=TU_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&locale=es)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USERNAME&layout=compact&theme=tokyonight&hide_border=true&locale=es)
-
-</div>
-
----
 
 ## 📬 Contacto
 
