@@ -58,7 +58,7 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 
 - Empresa de prácticas durante el Ciclo Medio, donde posteriormente fui **contratado con beca**.
 - Responsabilidades: **reparación de equipos informáticos**, instalación y configuración de sistemas operativos, y atención al cliente.
-- Adquirí experiencia real en entornos de soporte técnico profesional.
+- Adquirí experiencia real en entornos de trabajo empresarial y de soporte técnico profesional.
 
 ---
 
