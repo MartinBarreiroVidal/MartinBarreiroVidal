@@ -87,11 +87,6 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 
 > ⚙️ *Próximamente — actualmente trabajando en proyectos del ciclo DAM: aplicaciones web, programas en Java y sistemas de bases de datos.*
 
-<!-- 
-  Ancla aquí 3–5 repositorios una vez los tengas listos.
-  Mezcla proyectos propios con colaborativos para dar mejor imagen.
--->
-
 ---
 
 ## 🌍 Idiomas
@@ -103,7 +98,6 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 | 🇬🇧 Inglés | Avanzado – B2 |
 
 ---
-
 
 
 ## 📬 Contacto
@@ -120,7 +114,4 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e94560,100:0f3460&height=100&section=footer" width="100%"/>
-
-*¡Gracias por visitar mi perfil! No dudes en contactarme 🚀*
-
 </div>
