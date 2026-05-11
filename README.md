@@ -53,7 +53,7 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 
 ## 💼 Experiencia profesional
 
-### 🏢 WDixital — Técnico Informático en prácticas *(+ Contratación con beca)*
+### 🏢 ![WDixital](https://www.wdixital.com/) — Técnico Informático en prácticas *(+ Contratación con beca)*
 > Vigo, Galicia
 
 - Empresa de prácticas durante el Ciclo Medio, donde posteriormente fui **contratado con beca**.
