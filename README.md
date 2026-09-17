@@ -44,10 +44,10 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 
 ### Habilidades interpersonales
 
-- 🤝 Trabajo en equipo y colaboración
-- 💬 Buenas habilidades de comunicación
-- 🔍 Pensamiento analítico y resolución de problemas
-- ⚡ Actitud positiva y capacidad de aprendizaje rápido
+-  Trabajo en equipo y colaboración
+-  Buenas habilidades de comunicación
+-  Pensamiento analítico y resolución de problemas
+-  Actitud positiva y capacidad de aprendizaje rápido
 
 ---
 
@@ -105,7 +105,7 @@ Me considero una persona positiva, con buena actitud y con muchas ganas de entra
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-martinbarreirovidal2006%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:martinbarreirovidal2006@gmail.com)
-[![Teléfono](https://img.shields.io/badge/Teléfono-%2B34%20604%2002%2074%2030-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+34604027430)
+
 
 </div>
 
