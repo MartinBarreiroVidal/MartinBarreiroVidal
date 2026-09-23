@@ -8,7 +8,7 @@
 
 ## 👋 Sobre mí
 
-¡Hola! Soy **Martín Barreiro**, un estudiante apasionado por la informática y las nuevas tecnologías, residente en **Vigo, Galicia 🇪🇸**. Actualmente curso el Ciclo Superior de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el IES Daniel Castelao, donde estoy formándome en desarrollo de software, bases de datos y tecnologías web.
+Soy **Martín Barreiro**, un estudiante apasionado por la informática y las nuevas tecnologías, residente en **Vigo, Galicia 🇪🇸**. Actualmente curso el Ciclo Superior de **Desarrollo de Aplicaciones Multiplataforma (DAM)** en el IES Daniel Castelao, donde estoy formándome en desarrollo de software, bases de datos y tecnologías web.
 
 Me considero una persona positiva, con buena actitud y con muchas ganas de entrar en el mundo profesional y seguir aprendiendo cada día.
 
